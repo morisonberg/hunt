@@ -1,0 +1,1 @@
+typedef HitValue = ({String title, String subtitle});
